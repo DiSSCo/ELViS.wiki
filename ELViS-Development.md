@@ -41,7 +41,7 @@ Includes a link to the relevant [DiSSCo user stories](https://github.com/DiSSCo/
 
 6. **Ability to communicate with a VA Coordinator** (via the comments section) 
 
-7 **Save request as a draft** 
+7. **Save request as a draft** 
 
 8. **Submit a request for VA coordinator approval**
 
@@ -63,10 +63,9 @@ Includes a link to the relevant [DiSSCo user stories](https://github.com/DiSSCo/
 
 [Assess and validate the request for registration](https://github.com/DiSSCo/user-stories/issues#26)
 
+13. VA Coordinator functionality: approve the request.
 
-12. VA Coordinator functionality: approve the request.
-
-13. Display the current status of the request: "Draft" "Being Handled" "Submitted" "Approved". 
+14. Display the current status of the request: "Draft" "Being Handled" "Submitted" "Approved". 
 
 
 
