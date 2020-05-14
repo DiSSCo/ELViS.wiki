@@ -1,4 +1,3 @@
-|                |                                                                                      |
 |                | **Sprint-01**                                                                        |
 |----------------|--------------------------------------------------------------------------------------|
 | Sprint goal:   | finishing setting up environments, backend setup finished start frontend setup       |
@@ -10,7 +9,7 @@
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-02**                                                                            |
+|                | **Sprint-02**                                                                        |
 | Sprint goal:   | frontend setup finished; user registration/login; start on new role (VA Coordinator) |
 | Start week no: | 49                                                                                   |
 | Start date:    | 4-12-2019                                                                            |
@@ -20,7 +19,7 @@
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                |**Sprint-03**                                                                            |
+|                |**Sprint-03**                                                                         |
 | Sprint goal:   | prepare for testing; deployment of 1st MVP ElViS version (user registration/login)   |
 | Start week no: | 51                                                                                   |
 | Start date:    | 18-12-2019                                                                           |
@@ -30,7 +29,7 @@
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-04**                                                                            |
+|                | **Sprint-04**                                                                        |
 | Sprint goal:   | implementation VA Coordinator role                                                   |
 | Start week no: | 1                                                                                    |
 | Start date:    | 1-1-2020                                                                             |
