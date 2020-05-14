@@ -1,4 +1,4 @@
-.| Sprint no:           | Sprint-01                                                                            |
+| Sprint no:           | Sprint-01                                                                            |
 |----------------------|--------------------------------------------------------------------------------------|
 | Sprint goal:         | finishing setting up environments, backend setup finished start frontend setup       |
 | Start week no:       | 47                                                                                   |
