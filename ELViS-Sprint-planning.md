@@ -1,3 +1,4 @@
+|                |                                                                                      |
 |                | **Sprint-01**                                                                        |
 |----------------|--------------------------------------------------------------------------------------|
 | Sprint goal:   | finishing setting up environments, backend setup finished start frontend setup       |
@@ -19,7 +20,7 @@
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                |** Sprint-03**                                                                            |
+|                |**Sprint-03**                                                                            |
 | Sprint goal:   | prepare for testing; deployment of 1st MVP ElViS version (user registration/login)   |
 | Start week no: | 51                                                                                   |
 | Start date:    | 18-12-2019                                                                           |
@@ -89,7 +90,7 @@
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                |** Sprint-10**                                                                            |
+|                |**Sprint-10**                                                                            |
 | Sprint goal:   | implementation of editing VA Call webform by requesters after submittance            |
 | Start week no: | 13                                                                                   |
 | Start date:    | 23-3-2020                                                                            |
