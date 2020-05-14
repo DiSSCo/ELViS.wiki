@@ -1,7 +1,6 @@
 |                | ELViS Development phase 1                                                            |
-|                |                                                                                      | 
-|                | **Sprint-01**                                                                        |
 |----------------|--------------------------------------------------------------------------------------|
+|                | **Sprint-01**                                                                        |
 | Sprint goal:   | finishing setting up environments, backend setup finished start frontend setup       |
 | Start week no: | 47                                                                                   |
 | Start date:    | 18-11-2019                                                                           |
