@@ -1,3 +1,5 @@
+|                | ELViS Development phase 1                                                            |
+|                |                                                                                      | 
 |                | **Sprint-01**                                                                        |
 |----------------|--------------------------------------------------------------------------------------|
 | Sprint goal:   | finishing setting up environments, backend setup finished start frontend setup       |
