@@ -125,7 +125,7 @@
 | Start week no: | 19                                                                                   |
 | Start date:    | 4-5-2020                                                                             |
 | End week no:   | 20                                                                                   |
-| End date:      | 15-4-2020                                                                            |
+| End date:      | 15-5-2020                                                                            |
 | Planning date: | 6-5-2020                                                                             |
 | Testing date:  | 2-6-2020                                                                             |
 |                |                                                                                      |
