@@ -140,94 +140,94 @@
 | Testing date:  | 2-6-2020                                                                             |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-15**                                                                            |
-| Sprint goal:   | institutions (+ facilities and collections info)                                     |
+|                | **Sprint-15**                                                                        |
+| Sprint goal:   | start backend work on institutions (+ facilities and collections info)               |
 | Start week no: | 23                                                                                   |
 | Start date:    | 1-6-2020                                                                             |
 | End week no:   | 24                                                                                   |
 | End date:      | 12-6-2020                                                                            |
 | Planning date: | 3-6-2020                                                                             |
-| Testing date:  | 30-6-2020                                                                            |
+| Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-16**                                                                           |
-| Sprint goal:   | institutions (+ facilities and collections info)                                     |
+|                | **Sprint-16**                                                                        |
+| Sprint goal:   | deploy admin functionality and closing of VA Call on Acceptance and Production       |
 | Start week no: | 25                                                                                   |
 | Start date:    | 15-6-2020                                                                            |
 | End week no:   | 26                                                                                   |
 | End date:      | 26-6-2020                                                                            |
 | Planning date: | 17-6-2020                                                                            |
-| Testing date:  | 30-6-2020                                                                            |
+| Testing date:  | 18-6-2020                                                                            |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-17**                                                                            |
+|                | **Sprint-17**                                                                        |
 | Sprint goal:   | institutions (+ facilities and collections info)                                     |
 | Start week no: | 27                                                                                   |
-| Start date:    | 29-6-2020                                                                            |
-| End week no:   | 28                                                                                   |
-| End date:      | 10-7-2020                                                                            |
+| Start date:    | 1-7-2020                                                                             |
+| End week no:   | 27                                                                                   |
+| End date:      | 3-7-2020                                                                             |
 | Planning date: | 1-7-2020                                                                             |
-| Testing date:  | 28-7-2020                                                                            |
+| Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-18**                                                                            |
+|                | **Sprint-18**                                                                        |
+| Sprint goal:   | implementing new roles system (keycloak)                                             |
+| Start week no: | 32                                                                                   |
+| Start date:    | 5-8-2020                                                                             |
+| End week no:   | 33                                                                                   |
+| End date:      | 14-8-2020                                                                            |
+| Planning date: | 5-8-2020                                                                             |
+| Testing date:  |                                                                                      |
+|                |                                                                                      |
+|                |                                                                                      |
+|                | **Sprint-19**                                                                        |
+| Sprint goal:   | implementing new roles system (keycloak)                                             |
+| Start week no: | 34                                                                                   |
+| Start date:    | 19-8-2020                                                                            |
+| End week no:   | 35                                                                                   |
+| End date:      | 28-8-2020                                                                            |
+| Planning date: | 19-8-2020                                                                            |
+| Testing date:  |                                                                                      |
+|                |                                                                                      |
+|                |                                                                                      |
+|                | **Sprint-20**                                                                        |
+| Sprint goal:   | deploying new roles system (keycloak)                                                |
+| Start week no: | 36                                                                                   |
+| Start date:    | 2-9-2020                                                                             |
+| End week no:   | 37                                                                                   |
+| End date:      | 11-9-2020                                                                            |
+| Planning date: | 2-9-2020                                                                             |
+| Testing date:  | 11-9-2020                                                                            |
+|                |                                                                                      |
+|                |                                                                                      |
+|                | **Sprint-21**                                                                        |
 | Sprint goal:   | institutions (+ facilities and collections info) + supporting TA Calls               |
-| Start week no: | 29                                                                                   |
-| Start date:    | 13-7-2020                                                                            |
-| End week no:   | 30                                                                                   |
-| End date:      | 24-7-2020                                                                            |
-| Planning date: | 15-7-2020                                                                            |
-| Testing date:  | 28-7-2020                                                                            |
+| Start week no: | 38                                                                                   |
+| Start date:    | 16-9-2020                                                                            |
+| End week no:   | 39                                                                                   |
+| End date:      | 25-9-2020                                                                            |
+| Planning date: | 16-9-2020                                                                            |
+| Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-19**                                                                            |
+|                | **Sprint-22**                                                                        |
 | Sprint goal:   | institutions (+ facilities and collections info) + supporting TA Calls               |
-| Start week no: | 31                                                                                   |
-| Start date:    | 27-7-2020                                                                            |
-| End week no:   | 32                                                                                   |
-| End date:      | 7-8-2020                                                                             |
-| Planning date: | 29-7-2020                                                                            |
-| Testing date:  | 25-8-2020                                                                            |
+| Start week no: | 40                                                                                   |
+| Start date:    | 30-9-2020                                                                            |
+| End week no:   | 41                                                                                   |
+| End date:      | 9-10-2020                                                                            |
+| Planning date: | 30-9-2020                                                                            |
+| Testing date:  | 9-10-2020                                                                            |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-20**                                                                            |
-| Sprint goal:   | supporting TA Calls                                                                  |
-| Start week no: | 33                                                                                   |
-| Start date:    | 10-8-2020                                                                            |
-| End week no:   | 34                                                                                   |
-| End date:      | 21-8-2020                                                                            |
-| Planning date: | 12-8-2020                                                                            |
-| Testing date:  | 25-8-2020                                                                            |
-|                |                                                                                      |
-|                |                                                                                      |
-|                | **Sprint-21**                                                                            |
-| Sprint goal:   | supporting TA Calls                                                                  |
-| Start week no: | 35                                                                                   |
-| Start date:    | 24-8-2020                                                                            |
-| End week no:   | 36                                                                                   |
-| End date:      | 4-9-2020                                                                             |
-| Planning date: | 26-8-2020                                                                            |
-| Testing date:  | 22-9-2020                                                                            |
-|                |                                                                                      |
-|                |                                                                                      |
-|                | **Sprint-22**                                                                            |
-| Sprint goal:   | supporting TA Calls                                                                  |
-| Start week no: | 37                                                                                   |
-| Start date:    | 7-9-2020                                                                             |
-| End week no:   | 38                                                                                   |
-| End date:      | 18-9-2020                                                                            |
-| Planning date: | 9-9-2020                                                                             |
-| Testing date:  | 22-9-2020                                                                            |
-|                |                                                                                      |
-|                |                                                                                      |
-|                | **Sprint-23**                                                                            |
-| Sprint goal:   | supporting TA Calls                                                                  |
-| Start week no: | 39                                                                                   |
-| Start date:    | 21-9-2020                                                                            |
-| End week no:   | 40                                                                                   |
-| End date:      | 2-10-2020                                                                            |
-| Planning date: | 23-9-2020                                                                            |
-| Testing date:  | 20-10-2020                                                                           |
+|                | **Sprint-23**                                                                        |
+| Sprint goal:   | institutions (+ facilities and collections info) + supporting TA Calls               |
+| Start week no: | 42                                                                                   |
+| Start date:    | 14-10-2020                                                                           |
+| End week no:   | 43                                                                                   |
+| End date:      | 22-10-2020                                                                           |
+| Planning date: | 14-10-2020                                                                           |
+| Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
 |                | **Sprint-24**                                                                            |
