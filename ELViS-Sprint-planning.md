@@ -225,86 +225,68 @@
 | Start week no: | 42                                                                                   |
 | Start date:    | 14-10-2020                                                                           |
 | End week no:   | 43                                                                                   |
-| End date:      | 22-10-2020                                                                           |
+| End date:      | 23-10-2020                                                                           |
 | Planning date: | 14-10-2020                                                                           |
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-24**                                                                            |
-| Sprint goal:   | reporting (+ API ?)                                                                  |
-| Start week no: | 41                                                                                   |
-| Start date:    | 5-10-2020                                                                            |
-| End week no:   | 42                                                                                   |
-| End date:      | 16-10-2020                                                                           |
-| Planning date: | 7-10-2020                                                                            |
-| Testing date:  | 20-10-2020                                                                           |
+|                | **Sprint-24**                                                                        |
+| Sprint goal:   | institutions (+ facilities and collections info) + supporting TA Calls               |
+| Start week no: | 44                                                                                   |
+| Start date:    | 28-10-2020                                                                           |
+| End week no:   | 45                                                                                   |
+| End date:      | 6-11-2020                                                                            |
+| Planning date: | 28-10-2020                                                                           |
+| Testing date:  | 6-11-2020                                                                            |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-25**                                                                            |
-| Sprint goal:   | reporting (+ API ?)                                                                  |
-| Start week no: | 43                                                                                   |
-| Start date:    | 19-10-2020                                                                           |
-| End week no:   | 44                                                                                   |
-| End date:      | 30-10-2020                                                                           |
-| Planning date: | 21-10-2020                                                                           |
-| Testing date:  | 17-11-2020                                                                           |
+|                | **Sprint-25**                                                                        |
+| Sprint goal:   | reporting (+ API ?) + helpdesk functionality                                         |
+| Start week no: | 46                                                                                   |
+| Start date:    | 11-11-2020                                                                           |
+| End week no:   | 47                                                                                   |
+| End date:      | 20-10-2020                                                                           |
+| Planning date: | 20-11-2020                                                                           |
+| Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-26**                                                                            |
-| Sprint goal:   | helpdesk functionality                                                               |
-| Start week no: | 45                                                                                   |
-| Start date:    | 2-11-2020                                                                            |
-| End week no:   | 46                                                                                   |
-| End date:      | 13-11-2020                                                                           |
-| Planning date: | 4-11-2020                                                                            |
-| Testing date:  | 17-11-2020                                                                           |
+|                | **Sprint-26**                                                                        |
+| Sprint goal:   | reporting (+ API ?) + helpdesk functionality                                         |
+| Start week no: | 48                                                                                   |
+| Start date:    | 25-11-2020                                                                           |
+| End week no:   | 49                                                                                   |
+| End date:      | 4-12-2020                                                                            |
+| Planning date: | 25-11-2020                                                                           |
+| Testing date:  | 4-12-2020                                                                            |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-27**                                                                            |
-| Sprint goal:   | helpdesk functionality                                                               |
-| Start week no: | 47                                                                                   |
-| Start date:    | 16-11-2020                                                                           |
-| End week no:   | 48                                                                                   |
-| End date:      | 27-11-2020                                                                           |
-| Planning date: | 18-11-2020                                                                           |
-| Testing date:  | 15-12-2020                                                                           |
-|                |                                                                                      |
-|                |                                                                                      |
-|                | **Sprint-28**                                                                            |
+|                | **Sprint-27**                                                                        |
 | Sprint goal:   | loans & visits for individuals                                                       |
-| Start week no: | 49                                                                                   |
-| Start date:    | 30-11-2020                                                                           |
-| End week no:   | 50                                                                                   |
-| End date:      | 11-12-2020                                                                           |
-| Planning date: | 2-12-2020                                                                            |
-| Testing date:  | 15-12-2020                                                                           |
+| Start week no: | 50                                                                                   |
+| Start date:    | 9-12-2020                                                                            |
+| End week no:   | 51                                                                                   |
+| End date:      | 18-12-2020                                                                           |
+| Planning date: | 9-12-2020                                                                            |
+| Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-29**                                                                            |
+|                | **Sprint-28**                                                                        |
 | Sprint goal:   | loans & visits for individuals                                                       |
-| Start week no: | 51                                                                                   |
-| Start date:    | 14-12-2020                                                                           |
-| End week no:   | 52                                                                                   |
-| End date:      | 25-12-2020                                                                           |
-| Planning date: | 16-12-2020                                                                           |
-| Testing date:  | 12-1-2021                                                                            |
+| Start week no: | 1                                                                                    |
+| Start date:    | 6-1-2021                                                                             |
+| End week no:   | 2                                                                                    |
+| End date:      | 15-1-2021                                                                            |
+| Planning date: | 6-1-2021                                                                             |
+| Testing date:  | 15-1-2021                                                                            |
 |                |                                                                                      |
 |                |                                                                                      |
-|                | **Sprint-30**                                                                            |
-| Sprint goal:   | bugfixing / fine-tuning full ELViS v1                                                |
-| Start week no: | 2                                                                                    |
-| Start date:    | 11-1-2021                                                                            |
-| End week no:   | 3                                                                                    |
-| End date:      | 22-1-2021                                                                            |
-| Planning date: | 13-1-2021                                                                            |
-| Testing date:  | 26-1-2021                                                                            |
-|                |                                                                                      |
-|                |                                                                                      |
-|                | **Sprint-31**                                                                            |
-| Sprint goal:   | bugfixing / fine-tuning full ELViS v1                                                |
-| Start week no: | 4                                                                                    |
-| Start date:    | 25-1-2020                                                                            |
-| End week no:   | 5                                                                                    |
-| End date:      | 5-2-2021                                                                             |
-| Planning date: | 27-1-2021                                                                            |
-| Testing date:  | 9-2-2021                                                                             |                     
+|                | **Sprint-29**                                                                        |
+| Sprint goal:   | bugfixing / fine-tuning full ELViS v1.0                                              |
+| Start week no: | 3                                                                                    |
+| Start date:    | 20-1-2021                                                                            |
+| End week no:   | 4                                                                                    |
+| End date:      | 29-1-2021                                                                            |
+| Planning date: | 20-1-2020                                                                            |
+| Testing date:  | 29-1-2021                                                                            |
+
+                  
