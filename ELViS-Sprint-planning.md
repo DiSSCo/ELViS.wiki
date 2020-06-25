@@ -169,7 +169,7 @@
 | Planning date: | 1-7-2020                                                                             |
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
-|                                          summer break                                                 |
+|                |                                   summer break                                       |
 |                |                                                                                      |
 |                |                                                                                      |
 |                | **Sprint-18**                                                                        |
@@ -270,6 +270,8 @@
 | End date:      | 18-12-2020                                                                           |
 | Planning date: | 9-12-2020                                                                            |
 | Testing date:  |                                                                                      |
+|                |                                                                                      |
+|                |                                   holiday break                                      |
 |                |                                                                                      |
 |                |                                                                                      |
 |                | **Sprint-28**                                                                        |
