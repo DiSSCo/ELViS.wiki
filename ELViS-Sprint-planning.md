@@ -169,6 +169,8 @@
 | Planning date: | 1-7-2020                                                                             |
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
+|                                          summer break                                                 |
+|                |                                                                                      |
 |                |                                                                                      |
 |                | **Sprint-18**                                                                        |
 | Sprint goal:   | implementing new roles system (keycloak)                                             |
