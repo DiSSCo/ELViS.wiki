@@ -169,7 +169,9 @@
 | Planning date: | 1-7-2020                                                                             |
 | Testing date:  |                                                                                      |
 |                |                                                                                      |
+|                |                                                                                      |
 |                |                                   SUMMER BREAK                                       |
+|                |                                                                                      |
 |                |                                                                                      |
 |                | **Sprint-18**                                                                        |
 | Sprint goal:   | implementing new roles system (keycloak)                                             |
@@ -280,7 +282,9 @@
 | Planning date: | 16-12-2020                                                                           |
 | Testing date:  | 6-1-2021                                                                             |
 |                |                                                                                      |
+|                |                                                                                      |
 |                |                                   HOLIDAY BREAK                                      |
+|                |                                                                                      |
 |                |                                                                                      |
 |                | **Sprint-29**                                                                        |
 | Sprint goal:   | bugfixing / fine-tuning full ELViS v1.0                                              |
