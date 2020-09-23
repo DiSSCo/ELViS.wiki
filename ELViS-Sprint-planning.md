@@ -204,7 +204,7 @@
 |                |                                                                                      |
 |                |                                                                                      |
 |                | **Sprint-21**                                                                        |
-| Sprint goal:   | institutions (+ facilities and collections info) + supporting TA Calls               |
+| Sprint goal:   | finishing keycloak implementation & start on institutions/facilities                 |
 | Start week no: | 37                                                                                   |
 | Start date:    | 9-9-2020                                                                             |
 | End week no:   | 38                                                                                   |
