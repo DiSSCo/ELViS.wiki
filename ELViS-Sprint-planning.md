@@ -220,7 +220,7 @@
 | End week no:   | 40                                                                                   |
 | End date:      | 2-10-2020                                                                            |
 | Planning date: | 23-9-2020                                                                            |
-| Testing date:  | 7-10-2020                                                                            |
+| Testing date:  |                                                                                      |
 |                |                                                                                      |
 |                |                                                                                      |
 |                | **Sprint-23**                                                                        |
